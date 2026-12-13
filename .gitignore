@@ -1,7 +1,7 @@
 .env
 .env.*
 !.env.example
-!config/.env.example
-campos_fb60.txt
+fb60_fields.txt
 __pycache__/
 *.pyc
+dist/
