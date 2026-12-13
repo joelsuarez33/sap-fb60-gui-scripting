@@ -1,0 +1,16 @@
+{
+  "vendor": "100001",
+  "invoice_date": "today",
+  "reference": "0001A00000001",
+  "doc_type": "KR",
+  "amount": 121.00,
+  "currency": "ARS",
+  "lines": [
+    {
+      "gl_account": "600000",
+      "amount": 121.00,
+      "tax_code": "V1",
+      "cost_center": "CC1000"
+    }
+  ]
+}
